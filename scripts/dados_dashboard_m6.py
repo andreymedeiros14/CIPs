@@ -15,6 +15,10 @@ spec = importlib.util.spec_from_file_location("p", f"{ROOT}/scripts/pareceres_m6
 mod = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(mod)
 P = mod.P
+spec2 = importlib.util.spec_from_file_location("a", f"{ROOT}/scripts/acoes_m6.py")
+mod2 = importlib.util.module_from_spec(spec2)
+spec2.loader.exec_module(mod2)
+ACAO = mod2.A
 notas = json.load(open(CRUZ, encoding="utf-8"))
 
 ATIVO_NOME = {"FORTE": "FPSO Forte", "FRADE": "FPSO Frade", "BRAVO": "FPSO Bravo", "POLVO": "Polvo A",
@@ -170,7 +174,6 @@ for n in notas:
     vencida = dias is not None and dias > 0
     if n["nota"] in DUPLICADAS:
         rec, grupo = "CONSOLIDAR", 5
-        acao = f"Duplicada da {DUPLICADAS[n['nota']]}. {acao}"
     elif sit == "ENCERRAR":
         rec, grupo = "AVALIAR ENCERRAMENTO", 5
     elif n["nota"] in VALIDAR or score == 0:
@@ -192,7 +195,7 @@ for n in notas:
         "criada": n["criada"][:10] if n["criada"] else "", "concl": concl.isoformat() if concl else "",
         "dias": dias, "vencida": vencida, "crit": crit, "vib": vib_niv, "oleo": oleo_niv,
         "score": score, "motivos": motivos, "urg": urg, "rec": rec, "grupo": grupo, "seg": seg,
-        "ev": ev, "sit": sit, "parecer": parecer, "acao": acao,
+        "ev": ev, "sit": sit, "parecer": parecer, "acao": ACAO[n["nota"]],
     })
 
 saida.sort(key=lambda x: (x["grupo"], -x["score"], -(x["dias"] or -999), int(x["nota"])))

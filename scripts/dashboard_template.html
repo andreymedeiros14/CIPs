@@ -89,7 +89,7 @@ section.rank{margin-top:22px}
 .rk{min-width:1180px}
 .rk th{background:var(--hdr);color:#fff;font-size:12px;text-align:left;padding:8px 8px;position:sticky;top:0}
 .rk td{border-bottom:1px solid var(--line);padding:8px;vertical-align:top;font-size:12.5px}
-.rk tr.main:nth-of-type(4n+1) td{background:var(--rowA)}
+.rk tr.main:nth-of-type(odd) td{background:var(--rowA)}
 .rk td.pos{font-weight:700;font-size:16px;color:var(--title);text-align:center;width:38px}
 .rk .nota{font-weight:700}
 .rk .om{color:var(--ink-3);font-size:11.5px}
@@ -99,7 +99,6 @@ section.rank{margin-top:22px}
 .rk .prazo{color:var(--ink-3);font-size:11.5px}
 .pill{display:inline-block;border-radius:999px;padding:2px 8px;font-size:11.5px;font-weight:700;color:#fff;white-space:nowrap}
 .u-Alta{background:var(--u-alta)}.u-Média{background:var(--u-media);color:#2b1d05}.u-Baixa{background:var(--u-baixa)}
-.score{font-size:11.5px;color:var(--ink-3);margin-top:3px}
 .rec{font-weight:700;font-size:12px;letter-spacing:.2px}
 .rec-PRIORIZAR{color:var(--atr)}
 .rec-PROGRAMAR{color:#a8661a}
@@ -111,16 +110,13 @@ textarea.cm{width:100%;min-width:220px;min-height:58px;resize:vertical;border:1p
   font:inherit;font-size:12.5px;background:var(--surface);color:var(--ink)}
 textarea.cm:focus{outline:2px solid var(--focus);outline-offset:0}
 textarea.cm.has{border-color:var(--focus);background:color-mix(in srgb,var(--focus) 6%,var(--surface))}
-.more{background:none;border:0;color:var(--focus);cursor:pointer;font:inherit;font-size:11.5px;padding:0;margin-top:4px}
-tr.det td{background:var(--bg)!important;font-size:12.5px;color:var(--ink-2);padding:8px 12px 12px 48px}
-tr.det b{color:var(--ink)}
 .empty{padding:24px;text-align:center;color:var(--ink-3)}
 footer{margin-top:16px;font-size:12px;color:var(--ink-3);line-height:1.55}
 footer b{color:var(--ink-2)}
 @media (max-width:1100px){.c7,.c5{grid-column:span 12}.kpis{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media (max-width:640px){.wrap{padding:14px 16px 40px}.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}h1{font-size:22px}.bar{position:static}}
 @media print{
-  .bar,.tools .btn,.more{display:none!important}
+  .bar,.tools .btn{display:none!important}
   body{background:#fff}.card,.kpi,.tablewrap{box-shadow:none}
   .rk{min-width:0}textarea.cm{border:0;min-height:0;resize:none}
 }
@@ -462,14 +458,11 @@ function renderLista(base){
       <td><div>${n.ativo} <span class="desc">${esc(n.ativo_nome)}</span></div><div class="desc">${esc(n.tec)}</div>
           <div class="lvl"><i style="background:var(${cr.c})"></i>${esc(cr.s)}</div></td>
       <td>${prazo}</td>
-      <td><span class="pill u-${n.urg}">${n.urg}</span><div class="score">score ${n.score}</div></td>
+      <td><span class="pill u-${n.urg}">${n.urg}</span></td>
       <td>${esc(n.ev)}</td>
-      <td><div class="rec ${recCls}">${esc(n.rec)}</div><div>${esc(n.acao)}</div><button class="more" type="button" data-n="${n.nota}">ver parecer e cálculo</button></td>
+      <td><div class="rec ${recCls}">${esc(n.rec)}</div><div>${esc(n.acao)}</div></td>
       <td><textarea class="cm${c?' has':''}" data-n="${n.nota}" placeholder="Resultado da reunião, responsável, data">${esc(c)}</textarea></td>
-    </tr>
-    <tr class="det" id="d-${n.nota}" hidden><td colspan="9"><b>Parecer:</b> ${esc(n.parecer)}<br>
-      <b>Cálculo do score (${n.score}):</b> ${n.motivos.length?esc(n.motivos.join(' · ')):'nenhum dado alterado'}<br>
-      <b>Situação na análise de 01/12:</b> ${esc(n.sit)} · nota criada em ${br(n.criada)}</td></tr>`;
+    </tr>`;
   }).join('');
   body.querySelectorAll('textarea.cm').forEach(t=>{
     t.addEventListener('input', ()=>{
@@ -477,9 +470,6 @@ function renderLista(base){
       if (v.trim()) CM[t.dataset.n] = {texto:v, quando:new Date().toISOString()}; else delete CM[t.dataset.n];
       clearTimeout(t._t); t._t = setTimeout(guardar, 400);
     });
-  });
-  body.querySelectorAll('button.more').forEach(b=>b.onclick=()=>{
-    const d = document.getElementById('d-'+b.dataset.n); d.hidden = !d.hidden; b.textContent = d.hidden?'ver parecer e cálculo':'ocultar parecer';
   });
 }
 
