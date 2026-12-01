@@ -1,0 +1,135 @@
+﻿Área;Loc. instalação;TAG;Descrição;Grupo;Mar/26;Jun/26;Status;Data;Técnicas;Modo de falha;Obs
+WHPB - Sistema de Água Potável;PERGB-FAPO-DES-04-07-04;M-D1535A;M-D1535A (Motor Eletrico);Motor Eletrico;Normal;Normal;Normal;31/08/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPB - Sistema de Água Potável;PERGB-FAPO-DES-04-10-04;M-D1535B;M-D1535B (Motor Eletrico);Motor Eletrico;Normal;Normal;Normal;31/08/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPB - Sistema de Água Potável;PERGB-FAPO-DES-01-22-04;M-D1560;M-D1560 (Motor Eletrico);Motor Eletrico;Normal;Normal;Normal;31/08/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPB - Sistema de Água Potável;PERGB-FAPO-DES-04-07-01;PBE-D1535A;PBE-D1535A (Bomba);Bomba;Normal;Normal;Normal;31/08/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPB - Sistema de Água Potável;PERGB-FAPO-DES-04-10-01;PBE-D1535B;PBE-D1535B (Bomba);Bomba;Normal;Normal;Normal;31/08/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPB - Sistema de Água Potável;PERGB-FAPO-DES-01-22-01;PBE-D1560;PBE-D1560 (Bomba);Bomba;Normal;Normal;Normal;31/08/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPB - Sistema de Água Potável;PERGB-FAPO-DES-01-01;ZZZ-D1560;ZZZ-D1560 (Gerador Agua Pot);Gerador Agua Pot;Normal;Normal;Normal;31/08/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPB - Sistema de Ar Comprimido;PERGB-FSAC-CAR-01-04-19-01;55-E-7520;55-E-7520 (Resfriador);Resfriador;Normal;Normal;Normal;27/08/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPB - Sistema de Ar Comprimido;PERGB-FSAC-CAR-01-04-01-01;55-K-7510;55-K-7510 (Compressor Ar);Compressor Ar;Alarme;Alarme;Alarme;27/08/2026;"Análise de Vibração; Termografia; Inspeção Visual";Folga;"1 - Inspecionar as condições de fixação da máquina (base, skid, aperto dos parafusos do motor e compressor.
+2 - Avaliar possíveis influências externas (tubulação, esforços mecânicos).
+3 - Verificar acoplamento.
+4 - Verificar o balanceamento do conjunto.
+5 - Verificar o alinhamento do conjunto compressor."
+WHPB - Sistema de Ar Comprimido;PERGB-FSAC-CAR-01-07-01-01;55-K-7540;55-K-7540 (Compressor Ar);Compressor Ar;Normal;Normal;Normal;27/08/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPB - Sistema de Ar Comprimido;PERGB-FSAC-CAR-01-04-01-04;55-M-7510;55-M-7510 (Motor Eletrico);Motor Eletrico;Normal;Normal;Normal;27/08/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPB - Sistema de Ar Comprimido;PERGB-FSAC-CAR-01-07-01-04;55-M-7540;55-M-7540 (Motor Eletrico);Motor Eletrico;Normal;Normal;Normal;27/08/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPB - Sistema de Ar Comprimido;PERGB-FSAC-CAR-01-07-19-04;55-M-7550;55-M-7550 (Motor Eletrico);Motor Eletrico;Normal;Normal;Normal;27/08/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPB - Sistema de Captação de Água Salgada;PERGB-FSCA-ELT-01-28-04;53-M-7420;53-M-7420 (Motor Eletrico);Motor Eletrico;Normal;Normal;Normal;28/08/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPB - Sistema de Captação de Água Salgada;PERGB-FSCA-ELT-01-31-04;53-M-7425;53-M-7425 (Motor Eletrico);Motor Eletrico;Normal;Normal;Normal;28/08/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPB - Sistema de Captação de Água Salgada;PERGB-FSCA-ELT-01-22-04;53-M-7430;53-M-7430 (Motor Eletrico);Motor Eletrico;Normal;Normal;Normal;28/08/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPB - Sistema de Captação de Água Salgada;PERGB-FSCA-ELT-01-34-04;53-M-7440;53-M-7440 (Motor Eletrico);Motor Eletrico;Normal;Normal;Normal;28/08/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPB - Sistema de Captação de Água Salgada;PERGB-FSCA-ELT-01-37-04;53-M-7445;53-M-7445 (Motor Eletrico);Motor Eletrico;Normal;Normal;Normal;28/08/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPB - Sistema de Captação de Água Salgada;PERGB-FSCA-ELT-01-22-01;53-P-7430;53-P-7430 (Bomba);Bomba;Normal;Normal;Normal;28/08/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPB - Sistema de Captação de Água Salgada;PERGB-FSCA-ELT-01-34-01;53-P-7440;53-P-7440 (Bomba);Bomba;Normal;Normal;Normal;28/08/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPB - Sistema de Captação de Água Salgada;PERGB-FSCA-ELT-01-37-01;53-P-7445;53-P-7445 (Bomba);Bomba;Normal;Normal;Normal;28/08/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPB - Sistema de Combate a Incêndio;PERGB-FSCI-MBB-01-01;84-A-7200;84-A-7200 (Pacote/Skid);Pacote/Skid;Normal;Normal;Manutenção;01/09/2023;"Análise de Vibração; Termografia; Inspeção Visual";Manutenção;Defeito nos estabilizadores da bomba
+WHPB - Sistema de Combate a Incêndio;PERGB-FSCI-MBB-04-01;84-A-7300;84-A-7300 (Pacote/Skid);Pacote/Skid;Normal;Normal;Normal;01/09/2023;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPB - Sistema de Combate a Incêndio;PERGB-FSCI-MBB-01-10;84-GB-7200;84-GB-7200 (Gearbox);Gearbox;Alarme;Alarme;Manutenção;01/09/2023;"Análise de Vibração; Termografia; Inspeção Visual";Manutenção;Defeito nos estabilizadores da bomba
+WHPB - Sistema de Combate a Incêndio;PERGB-FSCI-MBB-04-10;84-GB-7300;84-GB-7300 (Gearbox);Gearbox;Alarme;Alarme;Alarme;01/09/2023;"Análise de Vibração; Termografia; Inspeção Visual";Desalinhamento;"1-Recomenda-se verificar o alinhamento do conjunto de transmissão e avaliar as condições de lubrificação da caixa de engrenagens, incluindo nível, qualidade e contaminação do lubrificante.                          2-inspecionar o estado dos dentes das engrenagens durante a próxima oportunidade de manutenção, a fim de identificar possíveis indícios de desgaste anormal."
+WHPB - Sistema de Drenagem Aberta;PERGB-PDAC-DRE-01-07-04;51-M-5110;51-M-5110 (Motor Eletrico);Motor Eletrico;Normal;Alarme;Alarme;28/08/2026;"Análise de Vibração; Termografia; Inspeção Visual";Desalinhamento;"1 - Inspecionar acoplamento.
+2 - Verificar pé manco.
+3 - Verificar o alinhamento do conjunto."
+WHPB - Sistema de Drenagem Aberta;PERGB-PDAC-DRE-01-10-04;51-M-5120;51-M-5120 (Motor Eletrico);Motor Eletrico;Manutenção;Normal;Normal;28/08/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPB - Sistema de Drenagem Aberta;PERGB-PDAC-DRE-01-07-01;51-P-5110;51-P-5110 (Bomba);Bomba;Normal;Normal;Normal;28/08/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPB - Sistema de Drenagem Aberta;PERGB-PDAC-DRE-01-10-01;51-P-5120;51-P-5120 (Bomba);Bomba;Manutenção;Normal;Normal;28/08/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPB - Sistema de Drenagem Fechada;PERGB-PDFC-DRE-01-07-04;49-M-5250;49-M-5250 (Motor Eletrico);Motor Eletrico;Normal;Normal;Normal;28/08/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPB - Sistema de Drenagem Fechada;PERGB-PDFC-DRE-01-10-04;49-M-5260;49-M-5260 (Motor Eletrico);Motor Eletrico;Normal;Normal;Normal;28/08/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPB - Sistema de Drenagem Fechada;PERGB-PDFC-DRE-01-07-01;49-P-5250;49-P-5250 (Bomba);Bomba;Normal;Normal;Normal;28/08/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPB - Sistema de Drenagem Fechada;PERGB-PDFC-DRE-01-10-01;49-P-5260;49-P-5260 (Bomba);Bomba;Normal;Normal;Normal;28/08/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPB - Sistema de Geração Auxiliar;PERGB-FSGA-MGA-01-01-01;71-G-9400;71-G-9400 (Gerador Eletrico);Gerador Eletrico;Normal;Normal;Normal;02/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPB - Sistema de Geração Auxiliar;PERGB-FSGA-MGA-01-04-01;71-M-9410;71-M-9410 (Motor Diesel);Motor Diesel;Normal;Normal;Normal;02/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPB - Sistema de Injeção de Água;PERGB-PSAI-MBB-01-34-01-04;44-M-1501;44-M-1501 (Motor Eletrico);Motor Eletrico;Manutenção;Manutenção;Normal;27/08/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPB - Sistema de Injeção de Água;PERGB-PSAI-MBB-01-34-07-04;44-M-1502;44-M-1502 (Motor Eletrico);Motor Eletrico;Manutenção;Manutenção;Normal;27/08/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPB - Sistema de Injeção de Água;PERGB-PSAI-MBB-04-34-01-04;44-M-1511;44-M-1511 (Motor Eletrico);Motor Eletrico;Normal;Normal;Normal;26/08/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPB - Sistema de Injeção de Água;PERGB-PSAI-MBB-04-34-07-04;44-M-1512;44-M-1512 (Motor Eletrico);Motor Eletrico;Normal;Normal;Normal;26/08/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPB - Sistema de Injeção de Água;PERGB-PSAI-MBB-13-34-01-04;44-M-1541;44-M-1541 (Motor Eletrico);Motor Eletrico;Normal;Normal;Normal;26/08/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPB - Sistema de Injeção de Água;PERGB-PSAI-MBB-13-34-07-04;44-M-1542;44-M-1542 (Motor Eletrico);Motor Eletrico;Normal;Normal;Normal;26/08/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPB - Sistema de Injeção de Água;PERGB-PSAI-MBB-19-34-01-04;44-M-1561;44-M-1561 (Motor Eletrico);Motor Eletrico;Normal;Normal;Normal;27/08/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPB - Sistema de Injeção de Água;PERGB-PSAI-MBB-19-34-07-04;44-M-1562;44-M-1562 (Motor Eletrico);Motor Eletrico;Normal;Normal;Normal;26/08/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPB - Sistema de Injeção de Água;PERGB-PSAI-MBB-22-34-01-04;44-M-1571;44-M-1571 (Motor Eletrico);Motor Eletrico;Manutenção;Manutenção;Manutenção;27/08/2026;"Análise de Vibração; Termografia; Inspeção Visual";Manutenção;Motor e bomba principal fora da base.
+WHPB - Sistema de Injeção de Água;PERGB-PSAI-MBB-22-34-07-04;44-M-1572;44-M-1572 (Motor Eletrico);Motor Eletrico;Manutenção;Manutenção;Manutenção;27/08/2026;"Análise de Vibração; Termografia; Inspeção Visual";Manutenção;Motor e bomba principal fora da base.
+WHPB - Sistema de Injeção de Água;;PERGB-PSAI-MBB-07-01-01;PERGB-PSAI-MBB-07-01-01;;Manutenção;Normal;Normal;01/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPB - Sistema de Injeção de Água;;PERGB-PSAI-MBB-07-10-01;PERGB-PSAI-MBB-07-10-01;;Manutenção;Normal;Normal;01/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPB - Sistema de Injeção de Água;;PERGB-PSAI-MBB-07-34-01-04;PERGB-PSAI-MBB-07-34-01-04;;Manutenção;Normal;Normal;01/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPB - Sistema de Injeção de Água;;PERGB-PSAI-MBB-07-34-07-04;PERGB-PSAI-MBB-07-34-07-04;;Manutenção;Normal;Normal;01/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPB - Sistema de Injeção de Água;;PERGB-PSAI-MBB-10-01-01;PERGB-PSAI-MBB-10-01-01;;Normal;Normal;Normal;01/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPB - Sistema de Injeção de Água;;PERGB-PSAI-MBB-10-10-01;PERGB-PSAI-MBB-10-10-01;;Normal;Normal;Normal;01/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPB - Sistema de Injeção de Água;;PERGB-PSAI-MBB-10-34-01-04;PERGB-PSAI-MBB-10-34-01-04;;Normal;Normal;Normal;01/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPB - Sistema de Injeção de Água;;PERGB-PSAI-MBB-10-34-07-04;PERGB-PSAI-MBB-10-34-07-04;;Normal;Normal;Normal;01/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPB - Sistema de Injeção de Água;;PERGB-PSCO-MBB-01-01-01;PERGB-PSCO-MBB-01-01-01;;Não Monitorado;Normal;Normal;01/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPB - Sistema de Injeção de Água;;PERGB-PSCO-MBB-01-07-01;PERGB-PSCO-MBB-01-07-01;;Não Monitorado;Normal;Normal;01/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPB - Sistema de Injeção de Água;;PERGB-PSCO-MBB-01-19-01-04;PERGB-PSCO-MBB-01-19-01-04;;Normal;Normal;Normal;01/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPB - Sistema de Injeção de Água;;PERGB-PSCO-MBB-01-19-07-04;PERGB-PSCO-MBB-01-19-07-04;;Normal;Normal;Normal;01/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPB - Sistema de Injeção de Água;;PERGB-PSCO-MBB-04-01-01;PERGB-PSCO-MBB-04-01-01;;Não Monitorado;Normal;Normal;01/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPB - Sistema de Injeção de Água;;PERGB-PSCO-MBB-04-07-01;PERGB-PSCO-MBB-04-07-01;;Não Monitorado;Normal;Normal;01/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPB - Sistema de Injeção de Água;;PERGB-PSCO-MBB-04-19-01-04;PERGB-PSCO-MBB-04-19-01-04;;Normal;Normal;Normal;01/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPB - Sistema de Injeção de Água;;PERGB-PSCO-MBB-04-19-07-04;PERGB-PSCO-MBB-04-19-07-04;;Normal;Normal;Normal;01/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPB - Sistema de Injeção de Água;;PERGB-PSCO-MBB-10-01-01;PERGB-PSCO-MBB-10-01-01;;Não Monitorado;Normal;Normal;01/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPB - Sistema de Injeção de Água;;PERGB-PSCO-MBB-10-07-01;PERGB-PSCO-MBB-10-07-01;;Não Monitorado;Normal;Normal;01/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPB - Sistema de Injeção de Água;;PERGB-PSCO-MBB-10-19-01-04;PERGB-PSCO-MBB-10-19-01-04;;Normal;Normal;Normal;01/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPB - Sistema de Injeção de Água;;PERGB-PSCO-MBB-10-19-07-04;PERGB-PSCO-MBB-10-19-07-04;;Normal;Normal;Normal;01/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPB - Sistema de Injeção de Água;;PERGB-PSCO-MBB-13-01-01;PERGB-PSCO-MBB-13-01-01;;Normal;Normal;Normal;01/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPB - Sistema de Injeção de Água;;PERGB-PSCO-MBB-13-07-01;PERGB-PSCO-MBB-13-07-01;;Normal;Normal;Normal;01/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPB - Sistema de Injeção de Água;;PERGB-PSCO-MBB-13-22-01-04;PERGB-PSCO-MBB-13-22-01-04;;Normal;Normal;Normal;01/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPB - Sistema de Injeção de Água;;PERGB-PSCO-MBB-13-22-07-04;PERGB-PSCO-MBB-13-22-07-04;;Normal;Normal;Normal;01/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPB - Sistema de Injeção de Água;;PERGB-PSCO-MBB-16-01-01;PERGB-PSCO-MBB-16-01-01;;Normal;Normal;Normal;01/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPB - Sistema de Injeção de Água;;PERGB-PSCO-MBB-16-07-01;PERGB-PSCO-MBB-16-07-01;;Normal;Normal;Normal;01/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPB - Sistema de Injeção de Água;;PERGB-PSCO-MBB-16-22-01-04;PERGB-PSCO-MBB-16-22-01-04;;Normal;Normal;Normal;01/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPB - Sistema de Injeção de Água;;PERGB-PSCO-MBB-16-22-07-04;PERGB-PSCO-MBB-16-22-07-04;;Normal;Normal;Normal;01/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPB - Sistema de Injeção de Água;;PERGB-PSCO-MBB-19-01-01;PERGB-PSCO-MBB-19-01-01;;Normal;Normal;Normal;01/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPB - Sistema de Injeção de Água;;PERGB-PSCO-MBB-19-07-01;PERGB-PSCO-MBB-19-07-01;;Normal;Normal;Normal;01/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPB - Sistema de Injeção de Água;;PERGB-PSCO-MBB-19-22-01-04;PERGB-PSCO-MBB-19-22-01-04;;Normal;Normal;Normal;01/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPB - Sistema de Injeção de Água;;PERGB-PSCO-MBB-19-22-07-04;PERGB-PSCO-MBB-19-22-07-04;;Normal;Normal;Normal;01/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPB - Sistema de Injeção de Água;PERGB-PSAI-MBB-01-10-01;WHPB-44-M-1500;WHPB-44-M-1500 (Motor WIP);Motor WIP;Manutenção;Normal;Normal;01/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPB - Sistema de Injeção de Água;PERGB-PSAI-MBB-01-01-01;WHPB-44-P-1500;WHPB-44-P-1500 (Bomba WIP);Bomba WIP;Manutenção;Normal;Normal;01/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPB - Sistema de Injeção de Água;PERGB-PSAI-MBB-04-10-01;WHPB-44-M-1510;WHPB-44-M-1510 (Motor WIP);Motor WIP;Normal;Normal;Normal;01/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPB - Sistema de Injeção de Água;PERGB-PSAI-MBB-04-01-01;WHPB-44-P-1510;WHPB-44-P-1510 (Bomba WIP);Bomba WIP;Normal;Normal;Normal;01/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPB - Sistema de Injeção de Água;PERGB-PSAI-MBB-07-10-01;WHPB-44-M-1520;WHPB-44-M-1520 (Motor WIP);Motor WIP;;Normal;Normal;01/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPB - Sistema de Injeção de Água;PERGB-PSAI-MBB-07-01-01;WHPB-44-P-1520;WHPB-44-P-1520 (Bomba WIP);Bomba WIP;;Normal;Normal;01/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPB - Sistema de Injeção de Água;PERGB-PSAI-MBB-10-10-01;WHPB-44-M-1530;WHPB-44-M-1530 (Motor WIP);Motor WIP;;Normal;Normal;01/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPB - Sistema de Injeção de Água;PERGB-PSAI-MBB-10-01-01;WHPB-44-P-1530;WHPB-44-P-1530 (Bomba WIP);Bomba WIP;;Normal;Normal;01/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPB - Sistema de Injeção de Água;PERGB-PSAI-MBB-13-10-01;WHPB-44-M-1540;WHPB-44-M-1540 (Motor WIP);Motor WIP;Normal;Normal;Normal;01/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPB - Sistema de Injeção de Água;PERGB-PSAI-MBB-13-01-01;WHPB-44-P-1540;WHPB-44-P-1540 (Bomba WIP);Bomba WIP;Normal;Normal;Normal;01/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPB - Sistema de Injeção de Água;PERGB-PSAI-MBB-19-10-01;WHPB-44-M-1560;WHPB-44-M-1560 (Motor WIP);Motor WIP;Normal;Normal;Normal;01/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPB - Sistema de Injeção de Água;PERGB-PSAI-MBB-19-01-01;WHPB-44-P-1560;WHPB-44-P-1560 (Bomba WIP);Bomba WIP;Normal;Normal;Normal;01/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPB - Sistema de Injeção de Água;PERGB-PSAI-MBB-22-10-01;WHPB-44-M-1570;WHPB-44-M-1570 (Motor WIP);Motor WIP;Manutenção;Normal;Normal;01/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPB - Sistema de Injeção de Água;PERGB-PSAI-MBB-22-01-01;WHPB-44-P-1570;WHPB-44-P-1570 (Bomba WIP);Bomba WIP;Manutenção;Normal;Normal;01/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPB - Sistema de Movimentação de Carga;PERGB-FSMC-GUI-01-13;58-W-9501;58-W-9501 (Guincho);Guincho;Normal;Normal;Normal;31/08/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPB - Sistema de Movimentação de Carga;PERGB-FSMC-GUI-01-16-01;58-W-9502;58-W-9502 (Misc Mov Carga);Misc Mov Carga;Normal;Normal;Normal;31/08/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPB - Sistema de Movimentação de Carga;PERGB-FSMC-GUI-01-19;58-W-9503;58-W-9503 (Guincho);Guincho;Normal;Normal;Normal;31/08/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPB - Sistema de Movimentação de Carga;PERGB-FSMC-GUI-01-25;58-W-9505;58-W-9505 (Misc Mov Carga);Misc Mov Carga;Normal;Normal;Normal;31/08/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPB - Sistema de Movimentação de Carga;PERGB-FSMC-GUI-01-28;58-W-9506;58-W-9506 (Motor Diesel);Motor Diesel;Normal;Normal;Normal;31/08/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPB - Sistema de Movimentação de Carga;PERGB-FSMC-GUI-04-13;58-W-9511;58-W-9511 (Guincho);Guincho;Normal;Normal;Normal;29/08/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPB - Sistema de Movimentação de Carga;PERGB-FSMC-GUI-04-16-01;58-W-9512;58-W-9512 (Misc Mov Carga);Misc Mov Carga;Normal;Normal;Normal;29/08/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPB - Sistema de Movimentação de Carga;PERGB-FSMC-GUI-04-19;58-W-9513;58-W-9513 (Guincho);Guincho;Normal;Normal;Normal;29/08/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPB - Sistema de Movimentação de Carga;PERGB-FSMC-GUI-04-25;58-W-9515;58-W-9515 (Misc Mov Carga);Misc Mov Carga;Normal;Normal;Normal;29/08/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPB - Sistema de Movimentação de Carga;PERGB-FSMC-GUI-04-28;58-W-9516;58-W-9516 (Motor Diesel);Motor Diesel;Normal;Normal;Normal;29/08/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPB - Sistema de Óleo Diesel;PERGB-FSOD-MBB-01-07-04;52-M-8900;52-M-8900 (Motor Eletrico);Motor Eletrico;Normal;Normal;Normal;28/08/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPB - Sistema de Óleo Diesel;PERGB-FSOD-MBB-01-10-04;52-M-8910;52-M-8910 (Motor Eletrico);Motor Eletrico;Normal;Alarme;Alarme;28/08/2026;"Análise de Vibração; Termografia; Inspeção Visual";Desalinhamento;"1 - Inspecionar acoplamento.
+2 - Verificar o alinhamento do conjunto"
+WHPB - Sistema de Óleo Diesel;PERGB-FSOD-MBB-01-16-04;52-M-8940;52-M-8940 (Motor Eletrico);Motor Eletrico;Normal;Normal;Não Monitorado;30/08/2026;"Análise de Vibração; Termografia; Inspeção Visual";Indisponibilidade operacional;Nível baixo no tanque
+WHPB - Sistema de Óleo Diesel;PERGB-FSOD-MBB-01-19-04;52-M-8950;52-M-8950 (Motor Eletrico);Motor Eletrico;Não Monitorado;Normal;Não Monitorado;30/08/2026;"Análise de Vibração; Termografia; Inspeção Visual";Indisponibilidade operacional;Nível baixo no tanque
+WHPB - Sistema de Óleo Diesel;PERGB-FSOD-MBB-01-07-01;52-P-8900;52-P-8900 (Bomba);Bomba;Normal;Normal;Normal;28/08/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPB - Sistema de Óleo Diesel;PERGB-FSOD-MBB-01-10-01;52-P-8910;52-P-8910 (Bomba);Bomba;Normal;Normal;Normal;28/08/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPB - Sistema de Óleo Diesel;PERGB-FSOD-MBB-01-16-01;52-P-8940;52-P-8940 (Bomba);Bomba;Normal;Normal;Não Monitorado;30/08/2026;"Análise de Vibração; Termografia; Inspeção Visual";Indisponibilidade operacional;Nível baixo no tanque
+WHPB - Sistema de Óleo Diesel;PERGB-FSOD-MBB-01-19-01;52-P-8950;52-P-8950 (Bomba);Bomba;Não Monitorado;Normal;Não Monitorado;30/08/2026;"Análise de Vibração; Termografia; Inspeção Visual";Indisponibilidade operacional;Nível baixo no tanque
+WHPB - Sistema de Tratamento de Efluentes Sanitários;PERGB-FSTD-TRA-01-01-01;19-A-8400;19-A-8400 (Pacote/Skid);Pacote/Skid;Normal;Normal;Normal;28/08/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPB - Sistema de Tratamento de Efluentes Sanitários;PERGB-FSTD-TRA-04-07-04;M-D1575A;M-D1575A (Motor Eletrico);Motor Eletrico;Normal;Normal;Normal;31/08/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPB - Sistema de Tratamento de Efluentes Sanitários;PERGB-FSTD-TRA-04-10-04;M-D1575B;M-D1575B (Motor Eletrico);Motor Eletrico;Normal;Normal;Normal;31/08/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPB - Sistema de Tratamento de Efluentes Sanitários;PERGB-FSTD-TRA-04-07-01;PBE-D1575A;PBE-D1575A (Bomba);Bomba;Normal;Normal;Normal;31/08/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPB - Sistema de Tratamento de Efluentes Sanitários;PERGB-FSTD-TRA-04-10-01;PBE-D1575B;PBE-D1575B (Bomba);Bomba;Normal;Normal;Normal;31/08/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPB - Sistema de Utilidades;;WHPB-HVAC - Trem A - Compressor;WHPB-HVAC - Trem A - Compressor;;;Normal;Normal;01/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPB - Transferência de Petróleo Bruto;PERGB-PSCO-MBB-01-07-01;WHPB-32-M-1400;WHPB-32-M-1400 (Motor Booster);Motor Booster;;Normal;Normal;01/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPB - Transferência de Petróleo Bruto;;WHP-B-BOMBA BOOSTER 32-P-1400;WHP-B-BOMBA BOOSTER 32-P-1400;;;Normal;Normal;01/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPB - Transferência de Petróleo Bruto;PERGB-PSCO-MBB-04-07-01;WHPB-32-M-1410;WHPB-32-M-1410 (Motor Booster);Motor Booster;;Normal;Normal;01/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPB - Transferência de Petróleo Bruto;;WHP-B-BOMBA BOOSTER 32-P-1410;WHP-B-BOMBA BOOSTER 32-P-1410;;;Normal;Normal;01/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPB - Transferência de Petróleo Bruto;PERGB-PSCO-MBB-10-07-01;WHPB-32-M-1430;WHPB-32-M-1430 (Motor Booster);Motor Booster;;Normal;Normal;01/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPB - Transferência de Petróleo Bruto;;WHP-B-BOMBA BOOSTER 32-P-1430;WHP-B-BOMBA BOOSTER 32-P-1430;;;Normal;Normal;01/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPB - Transferência de Petróleo Bruto;PERGB-PSCO-MBB-13-07-01;WHPB-32-M-1440;WHPB-32-M-1440 (Motor Booster);Motor Booster;;Normal;Normal;01/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPB - Transferência de Petróleo Bruto;;WHP-B-BOMBA BOOSTER 32-P-1440;WHP-B-BOMBA BOOSTER 32-P-1440;;;Normal;Normal;01/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPB - Transferência de Petróleo Bruto;PERGB-PSCO-MBB-16-07-01;WHPB-32-M-1450;WHPB-32-M-1450 (Motor Booster);Motor Booster;;Normal;Normal;01/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPB - Transferência de Petróleo Bruto;;WHP-B-BOMBA BOOSTER 32-P-1450;WHP-B-BOMBA BOOSTER 32-P-1450;;;Normal;Normal;01/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPB - Transferência de Petróleo Bruto;PERGB-PSCO-MBB-19-07-01;WHPB-32-M-1460;WHPB-32-M-1460 (Motor Booster);Motor Booster;;Normal;Normal;01/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPB - Transferência de Petróleo Bruto;;WHP-B-BOMBA BOOSTER 32-P-1460;WHP-B-BOMBA BOOSTER 32-P-1460;;;Normal;Normal;01/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;

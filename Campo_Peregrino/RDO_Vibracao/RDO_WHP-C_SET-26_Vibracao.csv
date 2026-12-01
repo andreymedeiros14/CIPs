@@ -1,0 +1,141 @@
+﻿Área;Loc. instalação;TAG;Descrição;Grupo;Jun/26;Set/26;Status;Data;Técnicas;Modo de falha;Obs
+WHPC - Sistema de Água Potável;1349-53PA001A-M01;53PA001A-M01;53PA001A-M01 (Motor Eletrico);Motor Eletrico;Normal;;Normal;04/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPC - Sistema de Água Potável;1349-53PA001B;53PA001B;53PA001B (Bomba);Bomba;Normal;;Normal;15/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPC - Sistema de Água Potável;1349-53PA001B-M01;53PA001B-M01;53PA001B-M01 (Motor Eletrico);Motor Eletrico;Normal;;Normal;15/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPC - Sistema de Água Potável;1349-53PA801A-M01;53PA801A-M01;53PA801A-M01 (Motor Eletrico);Motor Eletrico;Normal;;Normal;06/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPC - Sistema de Água Potável;1349-53PA801B-M01;53PA801B-M01;53PA801B-M01 (Motor Eletrico);Motor Eletrico;Normal;;Não Monitorado;17/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";Indisponibilidade Operacional;Vai realizar a troca somente no dia 19/09
+WHPC - Sistema de Água Potável;1349-53PX001;53PX001;53PX001 (Bomba);Bomba;Normal;;Normal;15/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPC - Sistema de Água Potável;1349-53PX001-M01;53PX001-M01;53PX001-M01 (Motor Eletrico);Motor Eletrico;Normal;;Normal;06/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPC - Sistema de Ar Comprimido;1349-63HE001A-M01;63HE001A-M01;63HE001A-M01 (Motor Eletrico);Motor Eletrico;Normal;;Normal;18/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPC - Sistema de Ar Comprimido;1349-63HE001B-M01;63HE001B-M01;63HE001B-M01 (Motor Eletrico);Motor Eletrico;Normal;;Normal;15/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPC - Sistema de Ar Comprimido;1349-63KC001A;63KC001A;63KC001A (Compressor Ar);Compressor Ar;Normal;;Normal;18/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPC - Sistema de Ar Comprimido;1349-63KC001A-M01;63KC001A-M01;63KC001A-M01 (Motor Eletrico);Motor Eletrico;Normal;;Normal;18/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPC - Sistema de Ar Comprimido;1349-63KC001B;63KC001B;63KC001B (Compressor Ar);Compressor Ar;Normal;;Normal;03/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPC - Sistema de Ar Comprimido;1349-63KC001B-M01;63KC001B-M01;63KC001B-M01 (Motor Eletrico);Motor Eletrico;Normal;;Normal;03/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPC - Sistema de Ar Comprimido;;WHPC-KC001A;WHPC-KC001A (Compressor);Compressor;Normal;;Normal;14/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPC - Sistema de Ar Comprimido;;WHPC-KC001A;WHPC-KC001A (Motor Elétrico);Motor Elétrico;Normal;;Normal;14/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPC - Sistema de Ar Comprimido;;WHPC-KC001B;WHPC-KC001B (Compressor);Compressor;Normal;;Normal;14/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPC - Sistema de Ar Comprimido;;WHPC-KC001B;WHPC-KC001B (Motor Elétrico);Motor Elétrico;Normal;;Normal;14/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPC - Sistema de Ar Condicionado (HVAC);1349-77GX001A;77GX001A;77GX001A (Bomba);Bomba;Normal;;Normal;04/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPC - Sistema de Ar Condicionado (HVAC);1349-77GX001A-M01;77GX001A-M01;77GX001A-M01 (Motor Eletrico);Motor Eletrico;Normal;;Normal;04/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPC - Sistema de Ar Condicionado (HVAC);1349-77GX001B;77GX001B;77GX001B (Bomba);Bomba;Não Monitorado;;Normal;16/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPC - Sistema de Ar Condicionado (HVAC);1349-77GX001B-M01;77GX001B-M01;77GX001B-M01 (Motor Eletrico);Motor Eletrico;Não Monitorado;;Normal;16/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPC - Sistema de Ar Condicionado (HVAC);1349-77GX001C;77GX001C;77GX001C (Bomba);Bomba;Normal;;Normal;04/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPC - Sistema de Ar Condicionado (HVAC);1349-77GX001C-M01;77GX001C-M01;77GX001C-M01 (Motor Eletrico);Motor Eletrico;Normal;;Normal;04/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPC - Sistema de Ar Condicionado (HVAC);1349-77KC001A;77KC001A;77KC001A (Compressor);Compressor;Normal;;Normal;04/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPC - Sistema de Ar Condicionado (HVAC);1349-77KC001B;77KC001B;77KC001B (Compressor);Compressor;Normal;;Normal;04/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPC - Sistema de Ar Condicionado (HVAC);1349-77KC002A;77KC002A;77KC002A (Compressor);Compressor;Normal;;Não Monitorado;17/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";Indisponibilidade Operacional;Indisponibilidade operacional
+WHPC - Sistema de Ar Condicionado (HVAC);1349-77KC002B;77KC002B;77KC002B (Compressor);Compressor;Normal;;Normal;04/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPC - Sistema de Ar Condicionado (HVAC);1349-77KC003A;77KC003A;77KC003A (Compressor);Compressor;Não Monitorado;;Não Monitorado;17/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";Indisponibilidade Operacional;Indisponibilidade operacional
+WHPC - Sistema de Ar Condicionado (HVAC);1349-77KC003B;77KC003B;77KC003B (Compressor);Compressor;Não Monitorado;;Não Monitorado;17/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";Indisponibilidade Operacional;Indisponibilidade operacional
+WHPC - Sistema de Captação de Água Salgada;1349-47KF001A-M01;47KF001A-M01;47KF001A-M01 (Motor Eletrico);Motor Eletrico;Alarme;;Manutenção;04/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";Manutenção;Reparo Externo
+WHPC - Sistema de Captação de Água Salgada;1349-47KF001B-M01;47KF001B-M01;47KF001B-M01 (Motor Eletrico);Motor Eletrico;Normal;;Manutenção;04/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";Manutenção;Reparo Externo
+WHPC - Sistema de Captação de Água Salgada;1349-47PX001A;47PX001A;47PX001A (Bomba);Bomba;Normal;;Manutenção;04/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";Manutenção;Reparo Externo
+WHPC - Sistema de Captação de Água Salgada;1349-47PX001A-M01;47PX001A-M01;47PX001A-M01 (Motor Eletrico);Motor Eletrico;Normal;;Manutenção;04/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";Manutenção;Reparo Externo
+WHPC - Sistema de Captação de Água Salgada;1349-47PX001B;47PX001B;47PX001B (Bomba);Bomba;Normal;;Manutenção;04/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";Manutenção;Reparo Externo
+WHPC - Sistema de Captação de Água Salgada;1349-47PX001B-M01;47PX001B-M01;47PX001B-M01 (Motor Eletrico);Motor Eletrico;Normal;;Manutenção;04/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";Manutenção;Reparo Externo
+WHPC - Sistema de Captação de Água Salgada;1349-50PA001A;50PA001A;50PA001A (Bomba);Bomba;Normal;;Normal;15/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPC - Sistema de Captação de Água Salgada;;WHPC-PS001A;WHPC-PS001A (Bomba SWLP);Bomba SWLP;Normal;;Normal;14/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPC - Sistema de Captação de Água Salgada;;WHPC-PS001A;WHPC-PS001A (Motor SWLP);Motor SWLP;Normal;;Normal;14/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPC - Sistema de Captação de Água Salgada;;WHPC-PS001B;WHPC-PS001B (Bomba SWLP);Bomba SWLP;Normal;;Normal;14/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPC - Sistema de Captação de Água Salgada;;WHPC-PS001B;WHPC-PS001B (Motor SWLP);Motor SWLP;Normal;;Normal;14/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPC - Sistema de Captação de Água Salgada;;WHPC-PS001C;WHPC-PS001C (Bomba SWLP);Bomba SWLP;Normal;;Normal;14/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPC - Sistema de Captação de Água Salgada;;WHPC-PS001C;WHPC-PS001C (Motor SWLP);Motor SWLP;Normal;;Normal;14/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPC - Sistema de Combate a Incêndio;1349-71PA002;71PA002;71PA002 (Bomba);Bomba;Normal;;Normal;03/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPC - Sistema de Combate a Incêndio;1349-71PA002-M01;71PA002-M01;71PA002-M01 (Motor Eletrico);Motor Eletrico;Alarme;;Alarme;03/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";Rolamento;Substituir rolamento NDE (6212C3) e Rolamento DE (6312C3)
+WHPC - Sistema de Combate a Incêndio;1349-71PI001A-X01;71PI001A-X01;71PI001A-X01 (Gearbox);Gearbox;Normal;;Alarme;05/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";Atrito;"1 - Avaliar a análise do óleo lubrificante verificando a viscosidade, contagem de partículas, ferrografia e/ou presença de água.
+2 - Inspecionar internamente as engrenagens quanto à presença de desgaste, pitting, micropitting e folgas.
+3 - Conferir o alinhamento."
+WHPC - Sistema de Combate a Incêndio;1349-71PI001B-X01;71PI001B-X01;71PI001B-X01 (Gearbox);Gearbox;Normal;;Normal;05/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPC - Sistema de Compressão de Gás;;WHPC - Sistema de Compressão de Gás;WHPC - Sistema de Compressão de Gás;;Normal;;Normal;14/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPC - Sistema de Drenagem Aberta;1349-15PH001A-M01;15PH001A-M01;15PH001A-M01 (Motor Eletrico);Motor Eletrico;Normal;;Normal;15/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPC - Sistema de Drenagem Aberta;1349-15PH001B-M01;15PH001B-M01;15PH001B-M01 (Motor Eletrico);Motor Eletrico;Normal;;Normal;15/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPC - Sistema de Drenagem Aberta;1349-56PA008A-M01;56PA008A-M01;56PA008A-M01 (Motor Eletrico);Motor Eletrico;Normal;;Normal;15/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPC - Sistema de Drenagem Aberta;1349-56PH009A-M01;56PH009A-M01;56PH009A-M01 (Motor Eletrico);Motor Eletrico;Normal;;Normal;15/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPC - Sistema de Drenagem Aberta;1349-56PH009B-M01;56PH009B-M01;56PH009B-M01 (Motor Eletrico);Motor Eletrico;Normal;;Normal;15/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPC - Sistema de Flare;1349-43PG001A;43PG001A;43PG001A (Bomba);Bomba;Normal;;Normal;17/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPC - Sistema de Flare;1349-43PG001A-M01;43PG001A-M01;43PG001A-M01 (Motor Eletrico);Motor Eletrico;Normal;;Normal;17/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPC - Sistema de Flare;1349-43PG001B;43PG001B;43PG001B (Bomba);Bomba;Normal;;Não Monitorado;18/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";Indisponibilidade Operacional;Depende Operação com FPSO
+WHPC - Sistema de Flare;1349-43PG001B-M01;43PG001B-M01;43PG001B-M01 (Motor Eletrico);Motor Eletrico;Normal;;Não Monitorado;18/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";Indisponibilidade Operacional;Depende Operação com FPSO
+WHPC - Sistema de Gás Combustível;1349-32PX001A;32PX001A;32PX001A (Bomba);Bomba;Normal;;Normal;16/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPC - Sistema de Gás Combustível;1349-32PX001A-M01;32PX001A-M01;32PX001A-M01 (Motor Eletrico);Motor Eletrico;Normal;;Normal;16/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPC - Sistema de Gás Combustível;1349-32PX001B;32PX001B;32PX001B (Bomba);Bomba;Normal;;Normal;16/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPC - Sistema de Gás Combustível;1349-32PX001B-M01;32PX001B-M01;32PX001B-M01 (Motor Eletrico);Motor Eletrico;Normal;;Normal;16/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPC - Sistema de Gás Combustível;1349-32PX002;32PX002;32PX002 (Bomba);Bomba;Normal;;Normal;16/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPC - Sistema de Gás Combustível;1349-32PX002-M01;32PX002-M01;32PX002-M01 (Motor Eletrico);Motor Eletrico;Normal;;Normal;16/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPC - Sistema de Geração de Emergência;1349-84EG001;84EG001;84EG001 (Gerador Diesel);Gerador Diesel;Normal;;Normal;17/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPC - Sistema de Geração Principal;1349-62PX001;62PX001;62PX001 (Bomba);Bomba;Normal;;Normal;03/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPC - Sistema de Geração Principal;1349-62PX001-M01;62PX001-M01;62PX001-M01 (Motor Eletrico);Motor Eletrico;Normal;;Normal;03/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPC - Sistema de Geração Principal;1349-62PX002;62PX002;62PX002 (Bomba);Bomba;Não Monitorado;;Não Monitorado;15/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";Indisponibilidade Operacional;Indisponibilidade operacional
+WHPC - Sistema de Geração Principal;1349-62PX002-M01;62PX002-M01;62PX002-M01 (Motor Eletrico);Motor Eletrico;Não Monitorado;;Não Monitorado;15/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";Indisponibilidade Operacional;Indisponibilidade operacional
+WHPC - Sistema de Geração Principal;1349-80EG001A;80EG001A;80EG001A (Gerador Eletrico);Gerador Eletrico;Não Monitorado;;Normal;17/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPC - Sistema de Geração Principal;1349-80EG001B;80EG001B;80EG001B (Gerador Eletrico);Gerador Eletrico;Não Monitorado;;Normal;06/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPC - Sistema de Geração Principal;1349-80PX002-M01;80PX002-M01;80PX002-M01 (Motor Eletrico);Motor Eletrico;Normal;;Não Monitorado;17/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";Indisponibilidade Operacional;Indisponibilidade operacional
+WHPC - Sistema de Geração Principal;1349-80PX004-M01;80PX004-M01;80PX004-M01 (Motor Eletrico);Motor Eletrico;Normal;;Normal;17/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPC - Sistema de Geração Principal;1349-80PX005-M01;80PX005-M01;80PX005-M01 (Motor Eletrico);Motor Eletrico;Normal;;Não Monitorado;17/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";Indisponibilidade Operacional;Indisponibilidade operacional
+WHPC - Sistema de Geração Principal;1349-80PX006-M01;80PX006-M01;80PX006-M01 (Motor Eletrico);Motor Eletrico;Normal;;Normal;17/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPC - Sistema de Geração Principal;;WHPC-EZ001A;WHPC-EZ001A (Gerador Elétrico);Gerador Elétrico;Normal;;Normal;14/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPC - Sistema de Geração Principal;;WHPC-EZ001A;WHPC-EZ001A (Turbina a Gás);Turbina a Gás;Normal;;Normal;14/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPC - Sistema de Geração Principal;;WHPC-EZ001B;WHPC-EZ001B (Gerador Elétrico);Gerador Elétrico;Normal;;Normal;14/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPC - Sistema de Geração Principal;;WHPC-EZ001B;WHPC-EZ001B (Turbina a Gás);Turbina a Gás;Normal;;Normal;14/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPC - Sistema de Injeção de Água;1349-21PX001A;21PX001A;21PX001A (Bomba);Bomba;Normal;;Normal;03/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPC - Sistema de Injeção de Água;1349-21PX001A-M01;21PX001A-M01;21PX001A-M01 (Motor Eletrico);Motor Eletrico;Normal;;Normal;03/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPC - Sistema de Injeção de Água;1349-21PX001B;21PX001B;21PX001B (Bomba);Bomba;Normal;;Manutenção;04/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";Manutenção;Excesso de Vibração
+WHPC - Sistema de Injeção de Água;1349-21PX001B-M01;21PX001B-M01;21PX001B-M01 (Motor Eletrico);Motor Eletrico;Normal;;Manutenção;04/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";Manutenção;Excesso de Vibração
+WHPC - Sistema de Injeção de Água;1349-21PX001C;21PX001C;21PX001C (Bomba);Bomba;Normal;;Normal;03/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPC - Sistema de Injeção de Água;1349-21PX001C-M01;21PX001C-M01;21PX001C-M01 (Motor Eletrico);Motor Eletrico;Normal;;Normal;03/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPC - Sistema de Injeção de Água;1349-21PX002A-M01;21PX002A-M01;21PX002A-M01 (Motor Eletrico);Motor Eletrico;Normal;;Normal;03/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPC - Sistema de Injeção de Água;1349-21PX002B-M01;21PX002B-M01;21PX002B-M01 (Motor Eletrico);Motor Eletrico;Normal;;Não Monitorado;15/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";Indisponibilidade Operacional;Indisponibilidade operacional
+WHPC - Sistema de Injeção de Água;1349-21PX003-M01;21PX003-M01;21PX003-M01 (Motor Eletrico);Motor Eletrico;Normal;;Normal;03/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPC - Sistema de Injeção de Água;1349-21PX004A-M01;21PX004A-M01;21PX004A-M01 (Motor Eletrico);Motor Eletrico;Normal;;Normal;15/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPC - Sistema de Injeção de Água;1349-21PX004B-M01;21PX004B-M01;21PX004B-M01 (Motor Eletrico);Motor Eletrico;Normal;;Normal;15/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPC - Sistema de Injeção de Água;1349-21PX005-M01;21PX005-M01;21PX005-M01 (Motor Eletrico);Motor Eletrico;Normal;;Normal;15/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPC - Sistema de Injeção de Água;1349-21PX006A-M01;21PX006A-M01;21PX006A-M01 (Motor Eletrico);Motor Eletrico;Normal;;Normal;03/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPC - Sistema de Injeção de Água;1349-21PX006B-M01;21PX006B-M01;21PX006B-M01 (Motor Eletrico);Motor Eletrico;Normal;;Não Monitorado;15/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";Indisponibilidade Operacional;Indisponibilidade operacional
+WHPC - Sistema de Injeção de Água;1349-21PX007-M01;21PX007-M01;21PX007-M01 (Motor Eletrico);Motor Eletrico;Normal;;Normal;03/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPC - Sistema de Injeção de Água;1349-29PA001A-M01;29PA001A-M01;29PA001A-M01 (Motor Eletrico);Motor Eletrico;Normal;;Manutenção;04/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";Manutenção;Selo degradado
+WHPC - Sistema de Injeção de Água;1349-29PA001B-M01;29PA001B-M01;29PA001B-M01 (Motor Eletrico);Motor Eletrico;Normal;;Normal;03/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPC - Sistema de Injeção de Água;1349-29PX001A-M01;29PX001A-M01;29PX001A-M01 (Motor Eletrico);Motor Eletrico;Normal;;Normal;03/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPC - Sistema de Injeção de Água;1349-29PX001B-M01;29PX001B-M01;29PX001B-M01 (Motor Eletrico);Motor Eletrico;Normal;;Não Monitorado;15/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";Indisponibilidade Operacional;Indisponibilidade operacional
+WHPC - Sistema de Injeção de Água;1349-29PX002A-M01;29PX002A-M01;29PX002A-M01 (Motor Eletrico);Motor Eletrico;Normal;;Normal;03/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPC - Sistema de Injeção de Água;1349-29PX002B-M01;29PX002B-M01;29PX002B-M01 (Motor Eletrico);Motor Eletrico;Normal;;Normal;15/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPC - Sistema de Injeção de Água;1349-29PA001A;WHPC-29PA001A;WHPC-29PA001A (Bomba WIP);Bomba WIP;Normal;;Normal;14/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPC - Sistema de Injeção de Água;1349-29PA001A;WHPC-29PA001A;WHPC-29PA001A (Motor WIP);Motor WIP;Normal;;Normal;14/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPC - Sistema de Injeção de Água;1349-29PA001B;WHPC-29PA001B;WHPC-29PA001B (Bomba WIP);Bomba WIP;Normal;;Normal;14/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPC - Sistema de Injeção de Água;1349-29PA001B;WHPC-29PA001B;WHPC-29PA001B (Motor WIP);Motor WIP;Normal;;Normal;14/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPC - Sistema de Injeção Química;1349-42PD101A-M01;42PD101A-M01;42PD101A-M01 (Motor Eletrico);Motor Eletrico;Normal;;Normal;04/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPC - Sistema de Injeção Química;1349-42PD101B-M01;42PD101B-M01;42PD101B-M01 (Motor Eletrico);Motor Eletrico;Normal;;Normal;17/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPC - Sistema de Injeção Química;1349-42PD201A-M01;42PD201A-M01;42PD201A-M01 (Motor Eletrico);Motor Eletrico;Normal;;Não Monitorado;17/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";Indisponibilidade Operacional;Indisponibilidade operacional
+WHPC - Sistema de Injeção Química;1349-42PD201B-M01;42PD201B-M01;42PD201B-M01 (Motor Eletrico);Motor Eletrico;Normal;;Não Monitorado;17/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";Indisponibilidade Operacional;Indisponibilidade operacional
+WHPC - Sistema de Injeção Química;1349-42PD311A-M01;42PD311A-M01;42PD311A-M01 (Motor Eletrico);Motor Eletrico;Normal;;Normal;04/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPC - Sistema de Injeção Química;1349-42PD311B-M01;42PD311B-M01;42PD311B-M01 (Motor Eletrico);Motor Eletrico;Normal;;Normal;17/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPC - Sistema de Injeção Química;1349-42PD321A-M01;42PD321A-M01;42PD321A-M01 (Motor Eletrico);Motor Eletrico;Normal;;Normal;04/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPC - Sistema de Injeção Química;1349-42PD321B-M01;42PD321B-M01;42PD321B-M01 (Motor Eletrico);Motor Eletrico;Normal;;Normal;17/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPC - Sistema de Injeção Química;1349-42PD351A-M01;42PD351A-M01;42PD351A-M01 (Motor Eletrico);Motor Eletrico;Normal;;Normal;17/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPC - Sistema de Injeção Química;1349-42PD351B-M01;42PD351B-M01;42PD351B-M01 (Motor Eletrico);Motor Eletrico;Normal;;Normal;17/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPC - Sistema de Óleo Diesel;1349-62PA001A;62PA001A;62PA001A (Bomba);Bomba;Normal;;Normal;03/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPC - Sistema de Óleo Diesel;1349-62PA001A-M01;62PA001A-M01;62PA001A-M01 (Motor Eletrico);Motor Eletrico;Normal;;Normal;03/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPC - Sistema de Óleo Diesel;1349-62PA001B;62PA001B;62PA001B (Bomba);Bomba;Normal;;Normal;15/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPC - Sistema de Óleo Diesel;1349-62PA001B-M01;62PA001B-M01;62PA001B-M01 (Motor Eletrico);Motor Eletrico;Normal;;Normal;15/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPC - Sistema de Óleo Diesel;1349-62PA002A;62PA002A;62PA002A (Bomba);Bomba;Normal;;Normal;04/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPC - Sistema de Óleo Diesel;1349-62PA002A-M01;62PA002A-M01;62PA002A-M01 (Motor Eletrico);Motor Eletrico;Normal;;Normal;04/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPC - Sistema de Óleo Diesel;1349-62PA002B;62PA002B;62PA002B (Bomba);Bomba;Normal;;Normal;15/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPC - Sistema de Óleo Diesel;1349-62PA002B-M01;62PA002B-M01;62PA002B-M01 (Motor Eletrico);Motor Eletrico;Normal;;Normal;15/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPC - Sistema de Tratamento de Efluentes Sanitários;1349-66PX001;66PX001;66PX001 (Bomba);Bomba;Normal;;Normal;16/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPC - Sistema de Tratamento de Efluentes Sanitários;1349-66PX001-M01;66PX001-M01;66PX001-M01 (Motor Eletrico);Motor Eletrico;Alarme;;Alarme;16/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";Rolamento;Substituir rolamento NDE (6204-2Z/C3) e rolamento DE (6205-2Z/C3).
+WHPC - Sistema de Tratamento de Efluentes Sanitários;1349-66PX002;66PX002;66PX002 (Bomba);Bomba;Normal;;Normal;16/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPC - Sistema de Tratamento de Efluentes Sanitários;1349-66PX002-M01;66PX002-M01;66PX002-M01 (Motor Eletrico);Motor Eletrico;Normal;;Normal;16/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPC - Sistema de Utilidades;1349-40PA001A;40PA001A;40PA001A (Bomba);Bomba;Normal;;Normal;15/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPC - Sistema de Utilidades;1349-40PA001A-M01;40PA001A-M01;40PA001A-M01 (Motor Eletrico);Motor Eletrico;Normal;;Normal;15/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPC - Sistema de Utilidades;1349-40PA001B;40PA001B;40PA001B (Bomba);Bomba;Normal;;Normal;03/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPC - Sistema de Utilidades;1349-40PA001B-M01;40PA001B-M01;40PA001B-M01 (Motor Eletrico);Motor Eletrico;Normal;;Normal;03/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPC - Sistema de Utilidades;;WHPC-PA001A;WHPC-PA001A (Bomba CM);Bomba CM;Normal;;Normal;14/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPC - Sistema de Utilidades;;WHPC-PA001A;WHPC-PA001A (Motor CM);Motor CM;Normal;;Normal;14/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPC - Sistema de Utilidades;;WHPC-PA001B;WHPC-PA001B (Bomba CM);Bomba CM;Normal;;Normal;14/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPC - Sistema de Utilidades;;WHPC-PA001B;WHPC-PA001B (Motor CM);Motor CM;Normal;;Normal;14/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPC - Transferência de Petróleo Bruto;;WHPC-21PA001A;WHPC-21PA001A (Bomba Booster);Bomba Booster;Normal;;Normal;14/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPC - Transferência de Petróleo Bruto;;WHPC-21PA001A;WHPC-21PA001A (Motor Booster);Motor Booster;Normal;;Normal;14/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPC - Transferência de Petróleo Bruto;;WHPC-21PA001B;WHPC-21PA001B (Bomba Booster);Bomba Booster;Normal;;Normal;14/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPC - Transferência de Petróleo Bruto;;WHPC-21PA001B;WHPC-21PA001B (Motor Booster);Motor Booster;Normal;;Normal;14/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPC - Transferência de Petróleo Bruto;;WHPC-21PA001C;WHPC-21PA001C (Bomba Booster);Bomba Booster;Normal;;Normal;14/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
+WHPC - Transferência de Petróleo Bruto;;WHPC-21PA001C;WHPC-21PA001C (Motor Booster);Motor Booster;Normal;;Normal;14/09/2026;"Análise de Vibração; Termografia; Inspeção Visual";;
