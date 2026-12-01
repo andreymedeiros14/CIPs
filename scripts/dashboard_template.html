@@ -135,7 +135,7 @@ footer b{color:var(--ink-2)}
   <div class="bar" role="toolbar" aria-label="Filtros">
     <div class="grp"><span class="lbl">Ativo</span><span id="f-ativo" data-dyn></span></div>
     <div class="grp"><span class="lbl">Técnica</span><span id="f-tec" data-dyn></span></div>
-    <div class="grp"><span class="lbl">Criticidade atual</span><span id="f-crit" data-dyn></span></div>
+    <div class="grp"><span class="lbl">Criticidade da nota</span><span id="f-crit" data-dyn></span></div>
     <button class="btn" id="limpar" type="button">Limpar filtros</button>
   </div>
 
@@ -161,8 +161,8 @@ footer b{color:var(--ink-2)}
       <div class="legend" id="lg-prazo2" data-dyn></div>
     </div>
     <div class="card c5">
-      <h2>Criticidade atual por técnica</h2>
-      <p class="hint">Último laudo de óleo ou última campanha de vibração. Clique para filtrar.</p>
+      <h2>Criticidade da nota por técnica</h2>
+      <p class="hint">Condição que abriu a nota: laudo de óleo da nota ou pior status no RDO. Clique para filtrar.</p>
       <div id="g-crit" data-dyn></div>
       <div class="legend" id="lg-crit" data-dyn></div>
     </div>
@@ -236,7 +236,7 @@ const TECS = [
   {k:'Lighthouse', s:'Lighthouse', c:'--lh'}];
 const CRITS = [
   {k:4, s:'Crítico', c:'--c4'}, {k:3, s:'Alarme / Anormal', c:'--c3'}, {k:2, s:'Alerta / Monitorar', c:'--c2'},
-  {k:1, s:'Normal', c:'--c1'}, {k:0, s:'Sem dado', c:'--c0'}];
+  {k:0, s:'Sem dado', c:'--c0'}];
 const PRAZO = [{k:true, s:'Atrasadas', c:'--atr'}, {k:false, s:'No prazo', c:'--ok'}];
 const RECS = ['PRIORIZAR JÁ','PROGRAMAR NO CICLO','MANTER NO PRAZO','VALIDAR EVIDÊNCIA','CONSOLIDAR','AVALIAR ENCERRAMENTO'];
 const ATIVOS = (()=>{const c={};NOTAS.forEach(n=>c[n.ativo]=(c[n.ativo]||0)+1);
@@ -373,7 +373,7 @@ function render(){
     `<div class="kpi red"><div class="v">${at}<small>${pct}%</small></div><div class="t">atrasadas</div></div>`+
     `<div class="kpi red"><div class="v">${pz}</div><div class="t">para priorizar já</div></div>`+
     `<div class="kpi"><div class="v">${al}</div><div class="t">com urgência alta</div></div>`+
-    `<div class="kpi"><div class="v">${cr}</div><div class="t">em estado crítico agora</div></div>`;
+    `<div class="kpi"><div class="v">${cr}</div><div class="t">notas críticas</div></div>`;
 
   // 1) ativo x técnica (ignora filtro de ativo, destaca)
   const s1 = NOTAS.filter(n=>pass(n,['ativo']));
@@ -405,7 +405,7 @@ function render(){
   // 4) criticidade por técnica
   const s4 = NOTAS.filter(n=>pass(n,['tec','crit']));
   stacked(document.getElementById('g-crit'), {
-    aria:'Criticidade atual por técnica', horizontal:true, ml:100,
+    aria:'Criticidade da nota por técnica', horizontal:true, ml:100,
     cats: TECS.map(t=>({k:t.k, s:t.s})), series: CRITS.map(c=>({k:c.k,s:c.s,c:c.c,dark:c.k===2||c.k===0})),
     val:(t,c)=>count(s4,n=>n.tec===t&&n.crit===c), selCat:F.tec, selSeg:F.crit,
     onCat:t=>{F.tec = F.tec===t?null:t; render();},
@@ -498,7 +498,7 @@ document.getElementById('salvar').onclick = ()=>{
   setSaved(`Arquivo salvo com ${Object.keys(CM).length} comentário(s).`);
 };
 document.getElementById('csv').onclick = ()=>{
-  const cols = ['Posição','Nota','Ordem','Ativo','Técnica','TAG','Descrição SAP','Concl. desejada','Dias de atraso','Urgência','Score','Criticidade atual','Evidência cruzada','Recomendação','Ação','Comentários'];
+  const cols = ['Posição','Nota','Ordem','Ativo','Técnica','TAG','Descrição SAP','Concl. desejada','Dias de atraso','Urgência','Score','Criticidade da nota','Evidência cruzada','Recomendação','Ação','Comentários'];
   const q = v => '"' + String(v==null?'':v).replace(/"/g,'""') + '"';
   const linhas = NOTAS.filter(n=>pass(n)).map(n=>[n.rank,n.nota,n.ordem,n.ativo,n.tec,n.tag,n.titulo,br(n.concl),n.dias>0?n.dias:0,n.urg,n.score,
     CRITS.find(c=>c.k===n.crit).s,n.ev,n.rec,n.acao,(CM[n.nota]||{}).texto||''].map(q).join(';'));

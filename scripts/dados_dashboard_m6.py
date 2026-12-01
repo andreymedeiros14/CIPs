@@ -139,8 +139,28 @@ for n in notas:
     if n_crit_seg >= 3:
         oleo_txt += f", {n_crit_seg} críticos seguidos"
 
-    # criticidade atual pela técnica da nota
-    crit = oleo_niv if tec == "Óleo lubrificante" else (vib_niv if tec in ("Vibração offline", "Vibração online") else 0)
+    # criticidade da nota = condição que abriu a nota (laudo normal não abre nota)
+    crit = 0
+    if tec == "Óleo lubrificante":
+        t = n["titulo"].upper().replace("Í", "I")
+        if "CRITICO" in t:
+            crit = 4
+        elif "ANORMAL" in t or "ALARME" in t:
+            crit = 3
+        elif "MONITORAR" in t or "ATENCAO" in t or "ATENÇÃO" in t:
+            crit = 2
+        elif n["oleo_amostra_nota"]:
+            crit = NIVEL_OLEO.get(n["oleo_amostra_nota"]["saude"], 0)
+        elif hs and n["criada"]:
+            # nota sem status no título: laudo vigente quando a nota foi criada
+            antes = [h for h in hs if h["coleta"] <= n["criada"][:10]]
+            if antes:
+                crit = NIVEL_OLEO.get(antes[-1]["saude"], 0)
+    elif tec in ("Vibração offline", "Vibração online"):
+        # pior status registrado no RDO (campanhas anteriores e atual) do conjunto da nota
+        crit = max([NIVEL_VIB.get(v, 0) for r in rdo for v in [r["status"], r["hist"][0][1], r["hist"][1][1]]], default=0)
+    if crit == 1:
+        crit = 0  # nota aberta sem achado alterado nos dados disponíveis
 
     # score
     score, motivos = 0, []
